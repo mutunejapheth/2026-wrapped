@@ -1,5 +1,0 @@
-# Exclude generated/local artifacts from grader build context.
-__pycache__
-*.pyc
-/.git
-/Dockerfile
